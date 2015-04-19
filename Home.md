@@ -1,12 +1,1 @@
-Features:
-* изучить API
-* написать список действий, которые можно измерять
-* различить основные типы результатов, получение данных для обработки
-* написать оболочку для данных
-* обработать аналитически результаты, визуализировать получаемые данные
-* сделать обратную связь, попытка востанавливать действия по результатам
-* определить (статистически) процент ошибок, выводить граффик обучаемости программы
-
-Дополнительно:
-* научиться передавать данные на смартфон
-* научиться обрабатывать (визуализировать) данные на телефоне (*)
+The program can recognize your current activity by analysis data packets from MindWave. The analysis is based on middle values of meditation and attention for different activities. So, if you want to improve accuracy and results, you can tell to program what are you doing while it is saving packets from device. In the program you may see graphic of yours indicators and average values. There are some buttons also, like ..., and list of activities which you can choose.
